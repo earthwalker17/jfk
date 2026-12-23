@@ -37,29 +37,29 @@
 <path d="M441 606L467 600" stroke="#d8822e" stroke-width="20" stroke-linecap="round"/>
 <ellipse cx="455" cy="603" rx="53" ry="30" transform="rotate(-13 455 603)" fill="none" stroke="#a5561e" stroke-width="4" stroke-dasharray="7 6"/>
 <rect x="560" y="526" width="22" height="22" rx="3" fill="#344760" stroke="#fff" stroke-width="4"/>
-<g font-family="Microsoft YaHei, sans-serif" font-size="27" fill="#405451">
+<g font-family="Arial, sans-serif" font-size="27" fill="#405451">
 <path d="M190 206 L218 103" stroke="#1a3441" stroke-width="6"/><path d="M217 98l8 39-18-9-17-1Z" fill="#1a3441"/>
 <text x="229" y="79" text-anchor="middle" font-weight="bold">N</text>
-<text x="1287" y="663" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-90 1287 663)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">休斯敦街</text>
-<text x="332" y="876" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-10 332 876)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">埃尔姆街</text>
-<text x="340" y="336" transform="rotate(-52 340 336)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">铁路</text>
-<text x="810" y="978" text-anchor="middle" fill="#6d7b76" letter-spacing="6">主街</text>
-<text x="1046" y="96" text-anchor="middle" fill="#253e50" font-weight="700" font-size="32">教科书仓库</text><text x="1046" y="143" text-anchor="middle" font-size="25">东南角一带</text>
-<text x="840" y="450" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#006861" transform="rotate(-45 840 450)" font-size="27" font-weight="bold">头伤反推方向</text>
-<text x="672" y="506" text-anchor="middle" font-size="26">草坡</text>
-<text x="554" y="258" font-size="25" fill="#5c736a">木栅栏</text>
+<text x="1287" y="663" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-90 1287 663)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">Houston St.</text>
+<text x="332" y="876" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-10 332 876)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">Elm Street</text>
+<text x="340" y="336" transform="rotate(-52 340 336)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">Railway</text>
+<text x="810" y="978" text-anchor="middle" fill="#6d7b76" letter-spacing="6">Main Street</text>
+<text x="1046" y="96" text-anchor="middle" fill="#253e50" font-weight="700" font-size="30">Book Depository</text><text x="1046" y="143" text-anchor="middle" font-size="25">Southeast corner</text>
+<text x="840" y="450" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#006861" transform="rotate(-45 840 450)" font-size="27" font-weight="bold">HSCA bearing</text>
+<text x="672" y="506" text-anchor="middle" font-size="26">Knoll</text>
+<text x="554" y="258" font-size="25" fill="#5c736a">Fence</text>
 <rect x="32" y="399" width="353" height="134" fill="#fff8ef" rx="5" stroke="#e3bf99" stroke-width="2"/>
 <path d="M385 496L433 541L451 567" stroke="#a5561e" stroke-width="4" fill="none"/>
-<text x="55" y="449" fill="#924416" font-weight="700" font-size="30">历史声学假说</text>
-<text x="55" y="497" fill="#894518" font-size="26">证据不足，位置未获证实</text>
+<text x="55" y="449" fill="#924416" font-weight="700" font-size="27">Acoustic hypothesis</text>
+<text x="55" y="497" fill="#894518" font-size="24">Location unconfirmed</text>
 <path d="M569 522L616 428H784" fill="none" stroke="#495e72" stroke-width="3"/>
-<text x="615" y="419" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#364b60" font-size="26">扎普鲁德机位</text>
+<text x="615" y="419" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#364b60" font-size="26">Camera</text>
 <circle cx="693" cy="662" r="19" stroke="#fff" fill="#193648" stroke-width="5"/>
 <circle cx="693" cy="662" r="5" fill="#fff"/>
 <path d="M709 670L761 704H930" fill="none" stroke="#193648" stroke-width="3"/>
-<text x="757" y="749" fill="#193648" font-size="33" font-weight="700">Z313 附近</text>
-<text x="757" y="789" fill="#365366" font-size="26">车辆参考位置</text>
-<text x="578" y="858" fill="#374e5c" font-size="26">行车方向</text>
+<text x="757" y="749" fill="#193648" font-size="33" font-weight="700">Near Z313</text>
+<text x="757" y="789" fill="#365366" font-size="26">Vehicle reference</text>
+<text x="578" y="858" fill="#374e5c" font-size="26">Travel</text>
 <path d="M61 954v14h170v-14M146 958v9" fill="none" stroke="#3d5358" stroke-width="4"/>
-<text x="248" y="975" font-size="24">约 20 米</text>
+<text x="248" y="975" font-size="24">~20 m</text>
 </g></svg>

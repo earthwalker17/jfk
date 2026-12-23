@@ -28,3 +28,10 @@ Thumbs.db
 desktop.ini
 .idea/
 .vscode/
+
+# Language-specific local drafts and historical editions
+*.zh.*
+*.zh-*.*
+**/zh/
+**/zh-CN/
+**/zh-TW/

@@ -65,26 +65,34 @@ blender -b --factory-startup --python-exit-code 1 -P scene/make.py -- Pedestal:1
 
 Outputs go to `build/scene/`. The second command renders a camera by name, width and sample count. Collection 00 contains reference markers. Collection 15 holds optional comparison geometry. The Blender scene includes 43 meshes, 475,530 polygon faces including reference geometry and 16 cameras. The portable GLB omits the camera rig, lights, helper geometry and detailed shader nodes. Blender files can carry machine-specific metadata. Inspect and strip it before replacing a public asset.
 
-For the standalone viewers use Node.js 22 and npm. The build reads the **tracked** GLB, poster and check table. It embeds the scene and the locally bundled runtime into English and Chinese HTML files.
+For the standalone viewer use Node.js 22 and npm. The build reads the **tracked** GLB, poster and check table. It embeds the scene and the locally bundled runtime into one English HTML file.
 
 ```sh
 npm ci --prefix viewer --ignore-scripts --no-audit --no-fund
 npm run --prefix viewer build
 ```
 
-Open `dist/Dealey-Viewer.html` or `dist/Dealey-Viewer.zh.html` locally. Use a browser with WebGL 2 and gzip DecompressionStream. Check all eight views, comparison markers and layer toggles. Save PNG exports the canvas without the HTML labels.
+Open `dist/Dealey-Viewer.html` locally. Use a browser with WebGL 2 and gzip DecompressionStream. Check all eight views, comparison markers and layer toggles. Save PNG exports the canvas without the HTML labels.
 
 ## Production assets
 
-[media/stills](../media/stills) contains 11 original images. Shots 09 and 10 are empty plates. The optional production workflow uses Pillow, FFmpeg with libx264 and locally licensed Microsoft YaHei and Consolas fonts. Set `DEALEY_FONTS` to the directory containing `msyh.ttc`, `msyhbd.ttc` and `consolab.ttf` outside Windows.
+[media/stills](../media/stills) contains 11 original images. Shots 09 and 10 are empty plates. The optional production workflow uses Pillow, FFmpeg with libx264 and locally licensed Arial and Consolas fonts. Set `DEALEY_FONTS` to the directory containing `arial.ttf`, `arialbd.ttf` and `consolab.ttf` outside Windows.
 
 ```sh
 python -m pip install Pillow
-python media/production/film.zh.py --test
-python media/production/film.zh.py
+python media/production/film.py --test
+python media/production/film.py
 blender -b models/Dealey-1963.blend --python-exit-code 1 -P scene/overhead.py
 python media/production/figures.py
 blender -b models/Dealey-1963.blend --python-exit-code 1 -P scene/plates.py
 ```
 
-The video script uses the published plates, dynamics and trajectory. The remaining commands create a plan and comparison panels, or render replacement plates with projection coordinates under `build/`. Some diagram labels and screen coordinates were composed by hand for the published framing. Review them if changing the camera. To regenerate the public PDFs, open the [two Chinese reports](zh/README.md) from a local checkout and print to PDF in Chromium with backgrounds enabled, CSS page size, no headers or footers and Chinese fonts installed. Rasterization may vary across platforms.
+The video script uses the published plates, dynamics and trajectory. The remaining commands create a plan and comparison panels, or render replacement plates with projection coordinates under `build/`. Some diagram labels and screen coordinates were composed by hand for the published framing. Review them if changing the camera.
+
+## Illustrated reports and release review
+
+Open [Film and direction](reports/direction.html) and [Spatial reconstruction](reports/reconstruction.html) in a local checkout. Print each report in Chromium with CSS page size, background graphics enabled, no margins and no browser header or footer. Save the output as `dist/direction.pdf` and `dist/reconstruction.pdf`. Verify the 8 and 6 pages respectively. Rasterization and line breaks may vary across platforms.
+
+The standalone [direction comparison](direction-test.html) embeds an unlabelled base map and draws English labels. The [direction map](figures/direction-map.svg) is an editable SVG. To reproduce the PNG, open the SVG in Chromium at 1470 × 1000 CSS pixels with device scale 1 and capture the viewport. The figure script also creates `build/plaza-map.png` with the numbered legend.
+
+Follow the [publication language policy](../LANGUAGE.md). Run the release check with `python tools/check_language.py --release-dir dist` after installing PyMuPDF in the build environment. This inspects the generated PDFs and HTML as well as tracked assets. The numerical workflow does not depend on PyMuPDF.

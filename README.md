@@ -2,7 +2,7 @@
 
 [![Reproduce public results](https://github.com/earthwalker17/jfk/actions/workflows/verify.yml/badge.svg)](https://github.com/earthwalker17/jfk/actions/workflows/verify.yml)
 [![Release](https://img.shields.io/github/v/release/earthwalker17/jfk)](https://github.com/earthwalker17/jfk/releases/latest)
-[中文导读](docs/zh/README.md) · [Study](docs/STUDY.md) · [Reproduction guide](docs/REPRODUCE.md) · [Sources](data/provenance/sources.csv) · [Open questions](docs/ROADMAP.md)
+[Study](docs/STUDY.md) · [Reproduction guide](docs/REPRODUCE.md) · [Sources](data/provenance/sources.csv) · [Open questions](docs/ROADMAP.md)
 
 How far can a short sequence of film and two historical surveys constrain the direction of the fatal shot in Dallas on 22 November 1963?
 
@@ -12,14 +12,20 @@ This research project connects **reproducible image measurements** with an **edi
 
 *Static reconstruction near frame Z312. Buildings, people, terrain and vehicle spacing vary in fidelity. The figures are scale proxies. No archival footage is embedded.*
 
+## Read the illustrated reports
+
+* **[Film and direction · 8-page PDF](https://github.com/earthwalker17/jfk/releases/download/v0.2.0/direction.pdf)** covers film timing, edge tracking, directional geometry and the acoustic hypothesis. [Editable HTML](docs/reports/direction.html) · [Direction map](docs/figures/direction-map.png)
+* **[Spatial reconstruction · 6-page PDF](https://github.com/earthwalker17/jfk/releases/download/v0.2.0/reconstruction.pdf)** covers the survey, reference heights, held-out landmarks and dynamic model. [Editable HTML](docs/reports/reconstruction.html) · [Landmark map](docs/figures/plaza-map.png)
+
 ## Explore the scene
 
 | Resource | Use |
 | --- | --- |
-| [Offline viewer · English](https://github.com/earthwalker17/jfk/releases/download/v0.1.0/Dealey-Viewer.html) · [中文版](https://github.com/earthwalker17/jfk/releases/download/v0.1.0/Dealey-Viewer.zh.html) | Save the HTML file and open locally in a current WebGL 2 browser. Choose **Uncertainty** to compare the three facade markers. |
+| [Offline viewer · English](https://github.com/earthwalker17/jfk/releases/download/v0.2.0/Dealey-Viewer.html) | Save the HTML file and open locally in a current WebGL 2 browser. Choose **Uncertainty** to compare the three facade markers. |
+| [Direction comparison](https://github.com/earthwalker17/jfk/releases/download/v0.2.0/direction-test.html) | Open locally to compare the plan, side and oblique projections. |
 | [Blender project](models/Dealey-1963.blend) · [GLB](models/Dealey-1963.glb) | Use Blender 4.5 for the editable scene, 16 cameras and comparison geometry. GLB carries the portable static scene. |
-| [Eleven stills](media/stills) · [33-second video](media/direction-study.zh.mp4) | Original visuals for review and editing. The silent video uses Chinese captions. |
-| [Release files and checksums](https://github.com/earthwalker17/jfk/releases/tag/v0.1.0) | Download individual models, viewers and public Chinese reports without cloning. |
+| [Eleven stills](media/stills) · [33-second video](media/direction-study.mp4) | Original visuals for review and editing. The silent video includes English captions. |
+| [Release files and checksums](https://github.com/earthwalker17/jfk/releases/tag/v0.2.0) | Download individual models, the viewer and both reports without cloning. |
 
 ## Three measurements to review
 
@@ -50,11 +56,13 @@ The default run recomputes 11 tables without archival images. The tests also rec
 | [analysis/](analysis) · [tests/](tests) | Registration, alternative alignments, map geometry, dynamics and numerical checks |
 | [data/](data) | Inputs by identifier and hash, film measurements, model outputs and validation tables |
 | [scene/](scene) · [models/](models) | Parametric Blender source and ready-to-open files |
-| [viewer/](viewer) | Offline Three.js application, translations and locked dependencies |
+| [viewer/](viewer) | Offline Three.js application, English interface and locked dependencies |
 | [media/](media) | Stills, video, camera projections and production scripts |
-| [docs/](docs) | English methods, review priorities, figures and Chinese public editions |
+| [docs/](docs) | Methods, review priorities, figures and printable reports |
 
 ## Review and reuse
+
+All public materials are in English. Other language editions remain local. See the [publication language policy](LANGUAGE.md).
 
 [Contributing](CONTRIBUTING.md) describes how to challenge a result or report a replication. See [CITATION.cff](CITATION.cff) for citation metadata and [CHANGELOG.md](CHANGELOG.md) for version history.
 

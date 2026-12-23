@@ -1,6 +1,6 @@
 # What the measurements can establish
 
-**Working paper · v0.1.0 · 22 November 1963, Dealey Plaza, Dallas**
+**Working paper · v0.2.0 · 22 November 1963, Dealey Plaza, Dallas**
 
 The central question is whether image motion and published survey geometry can independently locate a second firing position. This study finds no such constraint. It does find a repeatable forward shift of one image edge before a larger rearward shift, a measurable mismatch in a camera reconstruction and a vertical discrepancy when comparing two historical accounts. Each has a different unit and a different source of uncertainty.
 

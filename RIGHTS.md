@@ -9,12 +9,12 @@
 
 Suggested credit for a figure or modified scene
 
-> Dealey Plaza, 1963, earthwalker17, v0.1.0. https://github.com/earthwalker17/jfk. CC BY 4.0. Reconstruction. [Describe any changes.]
+> Dealey Plaza, 1963, earthwalker17, v0.2.0. https://github.com/earthwalker17/jfk. CC BY 4.0. Reconstruction. [Describe any changes.]
 
 ## Material outside this grant
 
 The [National Archives guidance on the Zapruder Film](https://www.archives.gov/research/jfk/faqs#zapruder-film) explains research access and copyright. The Sixth Floor Museum at Dealey Plaza holds the copyright. Archival availability alone does not establish redistribution rights. Other collections and individual items can carry separate terms.
 
-The Git repository and release assets omit historical film files, reproductions, scan strips, image crops, third-party document scans, and the original illustrated reports that embed them. Public Chinese editions use original diagrams, coordinates and renders. Some links lead to graphic historical material. Check the source's conditions before obtaining, displaying or redistributing it.
+The Git repository and release assets omit historical film files, reproductions, scan strips, image crops, third-party document scans, and the original illustrated reports that embed them. The English reports use original diagrams, coordinates and renders. Some links lead to graphic historical material. Check the source's conditions before obtaining, displaying or redistributing it.
 
 Keep restricted inputs in an external directory or the ignored `_local/` folder. No online service is required to run the calculations after dependency installation. Do not attach archival frames to pull requests or public issues.

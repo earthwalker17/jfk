@@ -27,14 +27,20 @@ def font(n, b):
     return ImageFont.truetype(
         str(
             Path(os.environ.get("DEALEY_FONTS", "C:/Windows/Fonts"))
-            / ("msyhbd.ttc" if b == 1 else "consolab.ttf" if b == 2 else "msyh.ttc")
+            / ("arialbd.ttf" if b == 1 else "consolab.ttf" if b == 2 else "arial.ttf")
         ),
         n,
     )
 
 
-def txt(x, y, s, n=30, c=cream, b=0, a="lm"):
-    d.text((x, y), s, font=font(n, b), fill=c, anchor=a)
+def txt(x, y, s, n=30, c=cream, b=0, a="lm", *, size=(1920,1080)):
+    face = font(n, b)
+    bounds = d.textbbox((x, y), s, font=face, anchor=a)
+    if bounds[0] < 0 or bounds[2] > size[0] or bounds[1] < 0 or bounds[3] > size[1]:
+        raise ValueError(f"Label outside frame: {s!r}")
+    if size == (1920,1080) and x < 480 and a == "lm" and bounds[2] > 459:
+        raise ValueError(f"Label outside sidebar: {s!r}")
+    d.text((x, y), s, font=face, fill=c, anchor=a)
 
 
 def line(x, y, X, Y, c=edge, w=2):
@@ -91,63 +97,63 @@ def base(j):
     txt(45, 161, "0" + str(j + 1) + "   /   04", 26, shade, 2)
     block = [
         (
-            ["迪利广场", "现场测绘"],
-            ["从车辆参考点回看，", "青线指向教科书仓库", "六楼东南端。"],
-            ["它采用委员会的距离", "和俯角作基准，不能", "独立验证这扇窗。"],
+            ["The view from", "Elm Street"],
+            ["The cyan line reaches", "the southeast end of", "the sixth floor."],
+            ["Its scale comes from", "the reenactment. The", "window is a reference."],
             "CE 884   /   CD 81",
         ),
         (
-            ["能定位到", "具体窗格吗？"],
-            ["同一高程基准下，", "黄点比报告的橙色", "中心低约 3.8 米。"],
-            ["橙圈半径约 7 米。", "资料的精度不足以", "分辨单扇窗。"],
+            ["Which window", "fits the data?"],
+            ["The shared origin puts", "the yellow mark 3.76 m", "below the HSCA centre."],
+            ["The 7 m radius spans", "several windows. The", "exact origin is uncertain."],
             "HSCA VI   /   §§ 139–141",
         ),
         (
-            ["逐帧观察", "先前移，再后移"],
-            ["以车身为参照。", "正值朝车头，负值", "朝车尾。"],
-            ["首次前移约 12 像素。", "后脑轮廓并不等同于", "颅骨质心。"],
+            ["Forward, then", "backward"],
+            ["Positive values point", "toward the front of the", "car. The edge first", "moves forward 12 px."],
+            ["The tracked hair edge", "can change shape as", "the head rotates."],
             "NARA   /   Z310–Z317",
         ),
         (
-            ["相同初始冲量", "不同后续运动"],
-            ["青线是基准情景。", "黄线改变连接特性。", "橙线另加反向冲量。"],
-            ["圆点代表抽象质量。", "参数为试算值，不能", "代替人体实测。"],
-            "RK4   /   Δt = 0.5 ms",
+            ["One impulse,", "three paths"],
+            ["Cyan follows the base", "case. Yellow changes", "the spring. Orange adds", "a reverse impulse."],
+            ["The two masses show", "possible responses.", "They are illustrative."],
+            "RK4   /   dt = 0.5 ms",
         ),
     ][j]
     for u, s in enumerate(block[0]):
-        txt(44, 253 + u * 70, s, 47, cream, 1)
+        txt(44, 245 + u * 65, s, 48, cream, 1)
     for u, s in enumerate(block[1]):
-        txt(44, 464 + u * 53, s, 31, cream)
+        txt(44, 437 + u * 46, s, 31, cream)
     line(44, 650, 422, 650)
     for u, s in enumerate(block[2]):
-        txt(44, 722 + u * 50, s, 28, shade)
-    txt(44, 979, block[3], 23, mint, 0)
-    txt(44, 1020, "历史复核  /  三维示意", 22, shade)
+        txt(44, 723 + u * 44, s, 29, shade)
+    txt(44, 962, block[3], 23, mint, 0)
+    txt(44, 1014, "HISTORICAL RECONSTRUCTION", 19, shade, 2)
     if j == 2:
-        txt(569, 92, "后脑轮廓相对 Z312 的水平位移", 42, cream, 1)
-        txt(569, 163, "单位为图像像素　·　每格约 54.6 毫秒", 28, shade)
+        txt(569, 92, "Rear hair edge relative to frame Z312", 42, cream, 1)
+        txt(569, 163, "Image pixels   /   54.6 ms per film frame", 28, shade)
         for v in range(-30, 21, 10):
             y = 478 - 12 * v
             line(665, y, 1801, y, shade if v == 0 else edge, 3 if v == 0 else 1)
             txt(630, y, str(v), 26, shade, 2, "rm")
         for k in range(8):
             txt(699 + k * 151, 899, "Z" + str(310 + k), 28, shade, 2, "mm")
-        txt(569, 994, "误差棒表示 54 组处理参数的范围，不代表置信区间。", 26, shade)
+        txt(569, 994, "Bars span 54 processing settings. No confidence level is implied.", 26, shade)
     if j == 3:
-        txt(569, 86, "双质量弹簧阻尼模型", 42, cream, 1)
-        txt(569, 151, "初始冲量 4.719 N·s　 /　质量 4.7 kg 与 35 kg", 28, shade)
-        for k, name in enumerate(["基准", "连接较硬", "附加冲量"]):
+        txt(569, 86, "Two masses coupled by a spring and damper", 42, cream, 1)
+        txt(569, 151, "Initial impulse 4.719 N·s    /    Masses 4.7 kg and 35 kg", 28, shade)
+        for k, name in enumerate(["Baseline", "Stiffer spring", "Extra impulse"]):
             txt(587, 237 + k * 76, name, 26, [mint, gold, rust][k], 1)
-        txt(570, 465, "第一质量块位移  /  mm", 25, shade)
+        txt(570, 465, "Displacement of mass 1   /   mm", 25, shade)
         for v in [-10, 0, 10, 20, 30, 40, 50]:
             y = 818 - 6 * v
             line(679, y, 1810, y, shade if v == 0 else edge, 2)
             txt(636, y, str(v), 24, shade, 2, "rm")
         for k in range(7):
             txt(683 + k * 186, 928, str(60 * k), 24, shade, 2, "mm")
-        txt(1811, 986, "模拟时间  /  ms", 26, shade, 0, "rm")
-        txt(570, 986, "假设检验　·　未以像素拟合位移", 25, shade)
+        txt(1811, 986, "Model time   /   ms", 26, shade, 0, "rm")
+        txt(570, 986, "Illustrative model independent of pixel measurements", 25, shade)
     return im
 
 
@@ -168,14 +174,14 @@ def render(j, t, img):
         x, y = 1241, 776
         ray(x, y, 1246, 306, tween((t - 0.55) / 2.9), mint, 6)
         point(x, y, mint, 10)
-        label(1290, 800, "车辆参考位置", mint)
+        label(1290, 800, "Vehicle reference", mint)
         if t > 0.9:
             point(1005, 733, gold, 9)
-            label(718, 727, "扎普鲁德机位", gold)
+            label(666, 727, "Camera position", gold)
         if t > 3.3:
-            label(1286, 297, "六楼东南端", mint)
+            label(1286, 297, "Sixth floor, southeast end", mint)
         if t > 4.2:
-            label(1286, 521, "复测斜距 80.86 m", cream)
+            label(1286, 521, "Survey slope distance 80.86 m", cream)
     elif j == 1:
         px, py = 1430.14, 320.3
         r = 285.17
@@ -190,9 +196,9 @@ def render(j, t, img):
         )
         for i, (x, y, Y, name, c) in enumerate(
             [
-                (1430, 320, 273, "报告标示中心", rust),
-                (1408, 473, 475, "统一起点后投影", gold),
-                (1502, 493, 640, "六楼窗边复测点", mint),
+                (1430, 320, 273, "HSCA centre", rust),
+                (1408, 473, 475, "Shared origin", gold),
+                (1502, 493, 640, "Reenactment", mint),
             ]
         ):
             if t > i * 1.6 + 0.25:
@@ -203,7 +209,7 @@ def render(j, t, img):
                 point(x, y, c)
                 label(661, Y, name, c)
         if t > 4.8:
-            label(1190, 897, "圈内含多扇窗　·　非概率区域", cream)
+            label(1190, 897, "The circle gives a scale of error only.", cream)
     elif j == 2:
         idx = clamp((t - 0.4) / 4.95) * 7
         for k, (z, v, lo, md, hi) in enumerate(obs):
@@ -228,7 +234,7 @@ def render(j, t, img):
                     "mm",
                 )
         if idx >= 7:
-            txt(1340, 168, "Z313 → Z317　−38 px", 26, gold, 1)
+            txt(1450, 165, "Z313 to Z317    -38 px", 26, gold, 1)
     else:
         idx = round(720 * clamp((t - 0.5) / 9.4))
         for k, c in enumerate([mint, gold, rust]):
@@ -300,7 +306,7 @@ if __name__ == "__main__":
                 "-movflags",
                 "+faststart",
                 "-an",
-                str(target / "direction-study.zh.mp4"),
+                str(target / "direction-study.mp4"),
             ],
             stdin=subprocess.PIPE,
         ) as f:

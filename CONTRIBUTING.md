@@ -11,9 +11,9 @@ Open an [issue](https://github.com/earthwalker17/jfk/issues) with the release or
 1. Branch from `main`. Keep one scientific question or software change per pull request.
 2. Declare the units, reference frame, source of each parameter and which data were used for calibration. Separate fitted, withheld and independently acquired observations.
 3. Retain the prior baseline until a change is justified. Include a before/after table and explain differences. Keep failed cases and describe any choices made after seeing the results.
-4. Run `python reproduce.py` and `python -m unittest discover -s tests -v`. When changing the viewer, rebuild both languages and check each preset. Explain which optional inputs you could access.
+4. Run `python reproduce.py` and `python -m unittest discover -s tests -v`. When changing the viewer, rebuild the English viewer and check each preset. Explain which optional inputs you could access.
 5. Keep source, documentation and generated outputs in sync. Inspect file metadata and the staged changes for private paths and restricted material. Follow [RIGHTS.md](RIGHTS.md).
 
-Use English for shared research notes. Chinese translations are welcome. Label simulations and renderings clearly. Cite any AI-assisted processing and disclose where it changes a measurement. Do not present generated detail as photographic evidence.
+Use English throughout public assets. Keep Chinese versions local. Follow the [publication language policy](LANGUAGE.md) and run `python tools/check_language.py` after staging changes. Label simulations and renderings clearly. Cite any AI-assisted processing and disclose where it changes a measurement. Do not present generated detail as photographic evidence.
 
 By contributing, you agree to license your original contribution under the applicable project terms and confirm you have the right to share it.

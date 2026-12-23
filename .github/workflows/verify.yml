@@ -25,3 +25,4 @@ jobs:
           cache-dependency-path: viewer/package-lock.json
       - run: npm ci --prefix viewer --ignore-scripts --no-audit --no-fund
       - run: npm run --prefix viewer build
+      - run: python tools/check_language.py
