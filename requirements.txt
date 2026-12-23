@@ -1,0 +1,2 @@
+# Reproduce the public numerical study (Python 3.11).
+numpy==2.4.3
