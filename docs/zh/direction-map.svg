@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1000" viewBox="0 0 1470 1000">
+<defs>
+<pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.45" fill="#a3b2ab" opacity=".54"/></pattern>
+<pattern id="b" width="14" height="14" patternTransform="rotate(40)" patternUnits="userSpaceOnUse"><path d="M2 0V14" stroke="#b5c0c1" stroke-width="4"/></pattern>
+<marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#304759"/></marker>
+<marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#007973"/></marker>
+</defs>
+<rect width="1470" height="1000" fill="#eef1eb"/><rect width="1470" height="1000" fill="url(#p)"/>
+<g stroke="#b4c1bd" stroke-width="3" fill="#fffefa">
+<path d="M0 824 Q360 851 594 675 C727 573 763 480 1026 364 Q1120 323 1101 307 L506 293 L512 195 Q556 211 681 210 L828 0 H891 L746 216 L1141 228 Q1200 229 1196 161 V0 H1345 V152 Q1345 235 1395 235 H1470 V370 H1374 Q1342 370 1342 406 V890 Q1340 934 1390 934 H1470 V1010 H0 V937 H1099 Q1192 940 1192 855 L1192 496 Q1192 421 1132 430 C991 468 842 599 745 694 Q450 956 0 925 Z"/>
+<path d="M0 798 Q321 810 542 680 L556 670 Q660 600 738 516 Q816 422 1065 331" fill="none"/>
+<path d="M975 822 Q973 758 1019 729 L1019 530 L1064 491 L1072 491 L1072 898 L1011 898Z" fill="#d9e5dd"/>
+<path d="M1105 486 Q1125 445 1154 484 V794 H1105Z" fill="#d9e5dd"/>
+</g>
+<g fill="none" stroke="#a8b7b4" stroke-width="2.5" stroke-dasharray="29 18">
+<path d="M0 866 C299 866 508 828 772 577 Q1160 232 1240 479 L1240 898"/><path d="M29 889 C289 889 539 800 825 548 Q1216 238 1267 456 V932"/>
+</g>
+<g stroke="#8e9fa3" fill="none"><path d="M219 574L659 18" stroke-width="22"/><path d="M219 574L659 18" stroke="#eaeee9" stroke-dasharray="3 15" stroke-width="22"/>
+<path d="M80 773L146 678L83 772L118 954" stroke-width="12"/></g>
+<g fill="#cbdad0" stroke="#98ac9d" stroke-width="2" opacity=".85">
+<circle cx="250" cy="706" r="43"/><circle cx="418" cy="669" r="41"/><circle cx="490" cy="615" r="42"/><circle cx="489" cy="543" r="38"/><circle cx="495" cy="319" r="39"/><circle cx="728" cy="315" r="35"/><circle cx="813" cy="433" r="37"/><circle cx="875" cy="314" r="34"/><circle cx="1026" cy="319" r="36"/><circle cx="965" cy="544" r="35"/>
+</g>
+<path d="M524 601 V505 Q524 349 674 349 H985 L960 382 H704 L565 531 L565 600 Z" fill="#dce5dc" stroke="#96a99f" stroke-width="6"/>
+<path d="M558 587V524L703 387H907 M526 498 Q526 355 673 355" fill="none" stroke="#f8f9f5" stroke-width="13"/>
+<path d="M526 492 Q530 349 672 355" fill="none" stroke="#798f8b" stroke-width="26" stroke-dasharray="4 11"/>
+<g fill="#e8ebe1" stroke="#7d928d" stroke-width="3"><circle cx="527" cy="494" r="22"/><circle cx="674" cy="357" r="22"/></g>
+<path d="M145 678L475 598V294H882" fill="none" stroke-width="7" stroke="#414f4b"/>
+<path d="M145 678L475 598V294H882" fill="none" stroke-width="12" stroke-dasharray="2 9" stroke="#414f4b"/>
+<path d="M921 9 V202H1170V9" fill="#dce4e4" stroke="#4b6272" stroke-width="5"/>
+<path d="M921 9 V202H1170V9" fill="url(#b)" opacity=".38"/>
+<path d="M1376 0V202H1470 M1376 396V884H1470" fill="#d2dcd9" stroke="#9facad" stroke-width="4"/>
+<path d="M693 662L1103 157L1190 235Z" fill="#008078" opacity=".14"/>
+<path d="M693 662L1138 203" stroke="#007973" stroke-width="7" marker-end="url(#arr)" fill="none"/>
+<path d="M693 662L455 603" stroke="#ae5c23" stroke-width="5" stroke-dasharray="12 10" fill="none"/>
+<path d="M693 662L571 537" stroke="#52667b" stroke-width="3.5" stroke-dasharray="4 7"/>
+<path d="M671 678Q618 731 535 773" stroke-width="6" stroke="#304759" fill="none" marker-end="url(#arrow)"/>
+<path d="M441 606L467 600" stroke="#d8822e" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="455" cy="603" rx="53" ry="30" transform="rotate(-13 455 603)" fill="none" stroke="#a5561e" stroke-width="4" stroke-dasharray="7 6"/>
+<rect x="560" y="526" width="22" height="22" rx="3" fill="#344760" stroke="#fff" stroke-width="4"/>
+<g font-family="Microsoft YaHei, sans-serif" font-size="27" fill="#405451">
+<path d="M190 206 L218 103" stroke="#1a3441" stroke-width="6"/><path d="M217 98l8 39-18-9-17-1Z" fill="#1a3441"/>
+<text x="229" y="79" text-anchor="middle" font-weight="bold">N</text>
+<text x="1287" y="663" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-90 1287 663)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">休斯敦街</text>
+<text x="332" y="876" stroke="#fffefa" stroke-width="7" paint-order="stroke" transform="rotate(-10 332 876)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">埃尔姆街</text>
+<text x="340" y="336" transform="rotate(-52 340 336)" text-anchor="middle" fill="#6d7b76" letter-spacing="4">铁路</text>
+<text x="810" y="978" text-anchor="middle" fill="#6d7b76" letter-spacing="6">主街</text>
+<text x="1046" y="96" text-anchor="middle" fill="#253e50" font-weight="700" font-size="32">教科书仓库</text><text x="1046" y="143" text-anchor="middle" font-size="25">东南角一带</text>
+<text x="840" y="450" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#006861" transform="rotate(-45 840 450)" font-size="27" font-weight="bold">头伤反推方向</text>
+<text x="672" y="506" text-anchor="middle" font-size="26">草坡</text>
+<text x="554" y="258" font-size="25" fill="#5c736a">木栅栏</text>
+<rect x="32" y="399" width="353" height="134" fill="#fff8ef" rx="5" stroke="#e3bf99" stroke-width="2"/>
+<path d="M385 496L433 541L451 567" stroke="#a5561e" stroke-width="4" fill="none"/>
+<text x="55" y="449" fill="#924416" font-weight="700" font-size="30">历史声学假说</text>
+<text x="55" y="497" fill="#894518" font-size="26">证据不足，位置未获证实</text>
+<path d="M569 522L616 428H784" fill="none" stroke="#495e72" stroke-width="3"/>
+<text x="615" y="419" stroke="#eef1eb" stroke-width="7" paint-order="stroke" fill="#364b60" font-size="26">扎普鲁德机位</text>
+<circle cx="693" cy="662" r="19" stroke="#fff" fill="#193648" stroke-width="5"/>
+<circle cx="693" cy="662" r="5" fill="#fff"/>
+<path d="M709 670L761 704H930" fill="none" stroke="#193648" stroke-width="3"/>
+<text x="757" y="749" fill="#193648" font-size="33" font-weight="700">Z313 附近</text>
+<text x="757" y="789" fill="#365366" font-size="26">车辆参考位置</text>
+<text x="578" y="858" fill="#374e5c" font-size="26">行车方向</text>
+<path d="M61 954v14h170v-14M146 958v9" fill="none" stroke="#3d5358" stroke-width="4"/>
+<text x="248" y="975" font-size="24">约 20 米</text>
+</g></svg>
